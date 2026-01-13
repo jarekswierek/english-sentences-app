@@ -1,0 +1,83 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# MyPy / type checking
+.mypy_cache/
+.dmypy.json
+.dmypy/
+.pyre/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+
+# Local data outputs (optional - adjust if you want to track some)
+*.tmp
+*.temp
+
+# SQLite and other local DBs
+*.sqlite3
+*.db
+
+# Python configuration
+.pyre/
+.pytype/
+
+# Poetry / pipenv / hatch artifacts
+.poetry-
+.pdm.toml
+.pdm.lock
+.hatch
+
+# Misc
+*.bak
